@@ -1,4 +1,5 @@
 # AFP Patronato San Vincenzo — Website Recreation
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/afpCSS)
 
 This repository contains a personal front-end recreation of the AFP Patronato San Vincenzo website, built from scratch with HTML, CSS and a small amount of JavaScript. It is a historical learning project, not the institution's official website or a current source of school information.
 
